@@ -3,3 +3,5 @@ LA COSA NOSTRACK STUDIO MULTIMEDIA
 Descomprime el ZIP y abre index.html. Para publicarlo, sube todos los archivos y la carpeta assets/ sin cambiar la estructura.
 
 Esta versión incluye un botón «Ver ejemplos» con icono de Instagram, centrado debajo del carrusel de artistas. Abre https://www.instagram.com/lacosanostrackstudio/ en una pestaña nueva. El sitio conserva las demás secciones, imágenes y carruseles.
+
+La portada para compartir en WhatsApp y redes está en assets/portada-redes.jpg (1200 × 630). La metadata apunta a https://lacosanostrackstudio.github.io/lcn/; publica el contenido completo del ZIP en esa ruta para activar la vista previa. Si compartiste la URL antes, algunas redes pueden conservar temporalmente la vista anterior en caché.
