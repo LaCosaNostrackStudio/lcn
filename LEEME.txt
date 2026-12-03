@@ -1,0 +1,5 @@
+LA COSA NOSTRACK STUDIO MULTIMEDIA
+
+Descomprime el ZIP y abre index.html. Para publicarlo, sube todos los archivos y la carpeta assets/ sin cambiar la estructura.
+
+Esta versión incluye un botón «Ver ejemplos» con icono de Instagram, centrado debajo del carrusel de artistas. Abre https://www.instagram.com/lacosanostrackstudio/ en una pestaña nueva. El sitio conserva las demás secciones, imágenes y carruseles.
